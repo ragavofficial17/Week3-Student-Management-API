@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:5000/students/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Arun Kumar\",\r
+
+    \    \"email\": \"arun@gmail.com\",\r
+
+    \    \"age\": 21,\r
+
+    \    \"course\": \"Computer Science\"\r
+
+    }"
+order: 1000
